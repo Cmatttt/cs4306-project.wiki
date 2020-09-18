@@ -21,5 +21,28 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 * Real-time or iterative location tracking options
 * Mobile and widget integration
 
+## UML Use Case Diagram
+
+***
 
 
+## UI Sketches
+
+***
+
+## Key use-cases
+
+***
+
+* Grab users location.
+* Use API key authenticate request to API.
+* give the API the users location.
+* API then takes the location and finds out where the user is (A store, mall, school, etc).
+* App will take that info from the API.
+* App will take then calculate risk factor of being in that location based on algorithm created.
+* The algorithm will consist of 3 categories. Low, Medium and High risk areas.
+
+## Architecture
+
+***
+This is an iOS application so we will be developing this using xCode IDE on mac OS with either apple laptops or a VM on a windows machine to allow us to use xCode. The language we will be mainly using is Swift and we may have some Javascript aswell in the app. The API we plan on using is Google Places API.
