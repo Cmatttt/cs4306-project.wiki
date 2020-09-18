@@ -16,6 +16,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 
 ***
 * Location tracking to see what public places the user visits
+* Reports the overall risk factor of the city they are in.
 * Possible notifications for higher risk areas
 * Minor suggestions to stay safe in certain places
 * Real-time or iterative location tracking options
@@ -35,6 +36,8 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ***
 
 * Grab users location.
+* Use grab the city the user is in and find the number of cases of that city in data set
+* algorithm takes the population of city and number of cases and creates overall risk report for that city.
 * Use API key authenticate request to API.
 * give the API the users location.
 * API then takes the location and finds out where the user is (A store, mall, school, etc).
