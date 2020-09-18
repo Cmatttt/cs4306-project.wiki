@@ -30,7 +30,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ## UI Sketches
 
 ***
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Untitled%20Diagram.drawio)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Sketch.png)
 ## Key use-cases
 
 ***
