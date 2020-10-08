@@ -21,6 +21,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 * Minor precaution suggestions to stay safe in certain places.
 * Real-time location onscreen updating.
 * Settings page to customize experience (notification toggling, location sharing).
+* Data is coming from https://github.com/Cmatttt/cs4306-project/blob/master/Texas%20COVID-19%20Case%20Count%20Data%20by%20County.xlsx which is an excel file. This data is updated on https://dshs.texas.gov/coronavirus/additionaldata.aspx
 
 
 ## UML Use Case Diagram
