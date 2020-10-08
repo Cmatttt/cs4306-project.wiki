@@ -38,7 +38,8 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 
 * When user opens the application, a map of their current location will display automatically.
 * Also upon startup, risk assessment algorithm will run, and calculated risk will be displayed.
-* The risk assessment algorithm will repeat if the user enters some locations (stores, colleges, etc.)
+* The risk assessment algorithm will repeat if the user enters some locations (stores, colleges, etc.).
+* Notifications require the use of the algorithm to assess risk (subject to change if impractical).
 
 
 ## Architecture
