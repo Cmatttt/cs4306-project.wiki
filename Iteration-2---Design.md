@@ -52,6 +52,6 @@ This is an iOS application so we will be developing this using Xcode IDE on macO
 ***
 Here we have just our initial code that calls the google api using my generated api key to give us our map on a fixed location (MCS building) from here doing this helped me get familiar with Swift programming language and now we have a map to go off of.
 
-![alt text](https://github.com/Cmatttt/cs4306-project/commit/5e0061868187b5cba8146dba7ee3b4726e2acd80)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/CodePic.png)
 
-![alt text](https://github.com/Cmatttt/cs4306-project/commit/695d67c4634fbfe1da75218922b329b292e76a5a)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/AppView.jpg)
