@@ -45,4 +45,4 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ## Architecture
 
 ***
-This is an iOS application so we will be developing this using Xcode IDE on mac OS with either apple laptops or a VM on a windows machine to allow us to use xCode. The language we will be mainly using is Swift and we may have some JavaScript aswell in the app. The API we plan on using is Google Places API. We will use datasets that contains the cases in each city of Texas and use that to create the city risk report.
+This is an iOS application so we will be developing this using Xcode IDE on macOS with either apple laptops or a VM on a windows machine to allow us to use Xcode. The language we will be mainly using is Swift and we may have some JavaScript as well in the app. We will also utilize the WidgetKit framework in Xcode to create live widgets for the app. The API we plan on using is Google Places API. We will use datasets that contains the cases in each city of Texas and use that to create the city risk report.
