@@ -10,7 +10,7 @@ Ethan Williams, Christian Matthews , Ugonna Oparaochaekwe
 
 ***
 
-We seek to provide an accessible tool for the public to assess their Covid-19 risk based on their current location.
+We seek to provide an accessible tool for the public to assess their Covid-19 risk based on their current location. The software will use data such as the user's map location, town population, crowding expectancy, and which buildings they enter to approximate the probability of an infection. The risk could be brought down perhaps, if the user indicates they are following safety precautions, such as wearing a mask. The app could also include an individual danger level, depending on a user's information (age, health conditions, etc.).
 
 ## Project Features
 
