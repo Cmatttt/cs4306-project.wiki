@@ -36,15 +36,10 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 
 ***
 
-* Grab users location.
-* Use grab the city the user is in and find the number of cases of that city in data set
-* algorithm takes the population of city and number of cases and creates overall risk report for that city.
-* Use API key authenticate request to API.
-* give the API the users location.
-* API then takes the location and finds out where the user is (A store, mall, school, etc).
-* App will take that info from the API.
-* App will take then calculate risk factor of being in that location based on algorithm created.
-* The algorithm will consist of 3 categories. Low, Medium and High risk areas.
+* When user opens the application, a map of their current location will display automatically.
+* Also upon startup, risk assessment algorithm will run, and calculated risk will be displayed.
+* The risk assessment algorithm will repeat if the user enters some locations (stores, colleges, etc.)
+
 
 ## Architecture
 
