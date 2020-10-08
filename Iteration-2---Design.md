@@ -10,17 +10,18 @@ Ethan Williams, Christian Matthews , Ugonna Oparaochaekwe
 
 ***
 
-We seek to provide an accessible tool for the public to assess their Covid-19 risk based on their current location.
+We seek to provide an accessible tool for the public to assess their Covid-19 risk based on their current location. The software will use data such as the user's map location, town population, crowding expectancy, and which buildings they enter to approximate the probability of an infection. The risk could be brought down, for example, if the user indicates they are taking safety precautions, such as wearing a mask.
 
 ## Project Features
 
 ***
-* Location tracking to see what public places the user visits
-* Reports the overall risk factor of the city they are in.
-* Possible notifications for higher risk areas
-* Minor suggestions to stay safe in certain places
-* Real-time or iterative location tracking options
-* Mobile and widget integration
+* Map display of the user's current location.
+* Reports the overall risk factor of their location automatically (subject to change - could become manual).
+* Possible notifications for higher risk areas.
+* Minor precaution suggestions to stay safe in certain places.
+* Real-time location onscreen updating.
+* Settings page to customize experience (notification toggling, location sharing).
+
 
 ## UML Use Case Diagram
 
