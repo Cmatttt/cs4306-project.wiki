@@ -41,6 +41,11 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 * The risk assessment algorithm will repeat if the user enters some locations (stores, colleges, etc.).
 * Notifications require the use of the algorithm to assess risk (subject to change if impractical).
 
+## UML Class diagram
+
+***
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Class%20Diagram)
+
 
 ## Architecture
 
