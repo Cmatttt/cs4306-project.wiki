@@ -15,12 +15,12 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ## Project Features
 
 ***
-* Map display of the user's current location.
-* Reports the overall risk factor of their location automatically (subject to change - could become manual).
-* Possible notifications for higher risk areas.
-* Minor precaution suggestions to stay safe in certain places.
-* Real-time location onscreen updating.
-* Settings page to customize experience (notification toggling).
+* Location tracking to see what public places the user visits
+* Reports the overall risk factor of the city they are in.
+* Possible notifications for higher risk areas
+* Minor suggestions to stay safe in certain places
+* Real-time or iterative location tracking options
+* Mobile and widget integration
 
 ## UML Use Case Diagram
 
