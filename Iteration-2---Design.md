@@ -55,6 +55,10 @@ Components used
 * SwiftUI
 
 
+## Class diagram
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Class%20Diagram)
+
+
 ## Initial Code
 
 ***
