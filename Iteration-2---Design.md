@@ -56,7 +56,7 @@ Components used
 
 
 ## Class diagram
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Class%20Diagram)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML.png)
 
 
 ## Initial Code
