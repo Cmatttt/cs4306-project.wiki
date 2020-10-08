@@ -46,3 +46,12 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 
 ***
 This is an iOS application so we will be developing this using Xcode IDE on macOS with either apple laptops or a VM on a windows machine to allow us to use Xcode. The language we will be mainly using is Swift and we may have some JavaScript as well in the app. We will also utilize the WidgetKit framework in Xcode to create live widgets for the app. The API we plan on using is Google Places API. We will use datasets that contains the cases in each city of Texas and use that to create the city risk report.
+
+## Initial Code
+
+***
+Here we have just our initial code that calls the google api using my generated api key to give us our map on a fixed location (MCS building) from here doing this helped me get familiar with Swift programming language and now we have a map to go off of.
+
+![alt text](https://github.com/Cmatttt/cs4306-project/commit/5e0061868187b5cba8146dba7ee3b4726e2acd80)
+
+![alt text](https://github.com/Cmatttt/cs4306-project/commit/695d67c4634fbfe1da75218922b329b292e76a5a)
