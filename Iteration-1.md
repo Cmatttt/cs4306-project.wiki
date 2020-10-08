@@ -20,7 +20,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 * Possible notifications for higher risk areas.
 * Minor precaution suggestions to stay safe in certain places.
 * Real-time location onscreen updating.
-* Settings page to customize experience (notification toggling).
+* Settings page to customize experience (notification toggling, location sharing).
 
 ## UML Use Case Diagram
 
