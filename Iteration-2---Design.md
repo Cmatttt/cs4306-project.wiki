@@ -26,7 +26,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ## UML Use Case Diagram
 
 ***
-![alt text](https://github.com/Cmatttt/cs4306-project/UML Use Case Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Use%20Case%20Diagram.png)
 
 ## UI Sketches
 
