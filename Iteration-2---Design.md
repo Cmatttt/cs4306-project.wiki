@@ -54,4 +54,4 @@ Here we have just our initial code that calls the google api using my generated 
 
 ![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/CodePic.png)
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/AppView.jpg)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/AppView_35.jpg)
