@@ -10,8 +10,18 @@ Ethan Williams, Christian Matthews , Ugonna Oparaochaekwe
 
 ***
 ### Purpose of the system
+
+The purpose of this system is to provide users with an app on their phone to let them know of the potential risk of getting COVID-19 in the area they are in. While using this app the user will know based on their location of their risk and be instructed to take proper precaution.
+
 ### Scope of the system
+
+This project is being made as a response to COVID-19 and as tensions start lower people are forgetting that we are still in a pandemic and we must protect yourself. This app will serve as a reminder and a tool to let you know how safe the current location you are in is.
+
+
 ### Objectives and success criteria of the project
+
+The objective of this project is to successfully be able to read COVID-19 data from cities in Texas and create an iOS app that will determine risk.
+
 ### Definitions, acronyms, and abbreviations
 ### References
 ### Overview
