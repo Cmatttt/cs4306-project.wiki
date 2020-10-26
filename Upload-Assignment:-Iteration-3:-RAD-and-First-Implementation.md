@@ -19,3 +19,12 @@ Ethan Williams, Christian Matthews , Ugonna Oparaochaekwe
 ## Current system
 
 ***
+
+## System Models
+
+***
+### Scenarios
+### Use Case Model
+### Object Model
+### Dynamic Model
+### User Interface-Navigational Paths and screen mockups
