@@ -64,9 +64,9 @@ The goal of this system is to have a handheld tool for Texas residents to have t
 5. Based on each place a risk will be created for that place.
 6. The app will take the users current location and display that cities risk assessment and the places risk.
 
-### Non functional requirements
-* Usability
-The app will only work if user grants the app access to current location
+## Non functional requirements
+### Usability
+* The app will only work if user grants the app access to current location
 * Reliability
 The app will be able to successfully determine the location of user and display risk assessment.
 * Performance
