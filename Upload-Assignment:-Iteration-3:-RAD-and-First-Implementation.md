@@ -30,6 +30,8 @@ The objective of this project is to successfully be able to read COVID-19 data f
 
 ***
 
+Currently the System grabs the users location (with permission) and places that location on the map. from here we will be able to call the data file to create the algorithm to create the risk assessment then display the risk.
+
 ## System Models
 
 ***
