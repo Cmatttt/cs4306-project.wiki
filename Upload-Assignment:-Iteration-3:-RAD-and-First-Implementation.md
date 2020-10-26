@@ -23,7 +23,22 @@ This project is being made as a response to COVID-19 and as tensions start lower
 The objective of this project is to successfully be able to read COVID-19 data from cities in Texas and create an iOS app that will determine risk.
 
 ### Definitions, acronyms, and abbreviations
+COVID-19, Coronavirus, Flu
+
 ### References
+
+* [Data being grabbed from here](https://dshs.texas.gov/coronavirus/additionaldata.aspx)
+
+* <https://developer.apple.com/library/archive/documentation/ToolsLanguages/Conceptual/Xcode_Overview/NavigatingYourWorkspace.html>
+
+* <https://developers.google.com/maps/documentation/ios-sdk/start>
+
+* <https://guides.cocoapods.org/using/getting-started.html>
+
+* <https://developer.apple.com/documentation/corelocation/>
+
+* <https://developer.apple.com/documentation/corelocation/cllocationmanager>
+
 ### Overview
 
 ## Current system
