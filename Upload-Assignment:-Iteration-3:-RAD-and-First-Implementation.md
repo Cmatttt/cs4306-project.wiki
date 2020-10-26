@@ -94,4 +94,6 @@ The scenarios integral to this software occur when a user enters a building, zon
 
 ![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Object_Domain_Model.png)
 ### Dynamic Model
+
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Sequence%20Diagram.png)
 ### User Interface-Navigational Paths and screen mockups
