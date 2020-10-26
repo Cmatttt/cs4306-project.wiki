@@ -25,6 +25,8 @@ Ethan Williams, Christian Matthews , Ugonna Oparaochaekwe
 ***
 ### Scenarios
 ### Use Case Model
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Use%20Case%20Diagram.png)
+
 ### Object Model
 ### Dynamic Model
 ### User Interface-Navigational Paths and screen mockups
