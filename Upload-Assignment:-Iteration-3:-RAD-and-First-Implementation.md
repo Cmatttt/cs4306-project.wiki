@@ -101,3 +101,10 @@ The scenarios integral to this software occur when a user enters a building, zon
 ### User Interface-Navigational Paths and screen mockups
 
 ![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Flow.png)
+
+# First Implementation
+
+***
+The code for our first implementation is [here](https://github.com/Cmatttt/cs4306-project/blob/master/CS/ViewController.swift) The code request access from user to get their location. Once location is had it displays the area of the the location, next is to add a point on the exact location. Code needed to be added [here](https://github.com/Cmatttt/cs4306-project/blob/master/CS/Info.plist) to create the message requesting access to location. Here is what the app looks like so far.
+
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/impl3pic.png)
