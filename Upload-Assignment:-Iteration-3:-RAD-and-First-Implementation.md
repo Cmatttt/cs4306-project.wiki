@@ -48,17 +48,32 @@ COVID-19, Coronavirus, Flu
 Currently the System grabs the users location (with permission) and places that location on the map. from here we will be able to call the data file to create the algorithm to create the risk assessment then display the risk.
 
 ## Proposed system
+
+***
+
 ### Overview
+
+The goal of this system is to have a handheld tool for Texas residents to have to be able to know the risk of where they are at whether they are traveling or going to the store. Having a tool like this could help users know their risk and could help make a decision on where to stop to take a break while traveling.
+
 ### Functional requirements
+
+1. This app will use data found from [here](https://dshs.texas.gov/coronavirus/additionaldata.aspx) and incoorerate it in the app
+2. The app will use the data that was grabbed to take the population of each city in texas and its current COVID count and create a risk assesment for that city.
+3. This app will use google maps and places API and successfully incorporate into the app.
+4. The API will be used to determine the type of place the user is currently in
+5. Based on each place a risk will be created for that place.
+6. The app will take the users current location and display that cities risk assessment and the places risk.
+
 ### Non functional requirements
 * Usability
+The app will only work if user grants the app access to current location
 * Reliability
+The app will be able to successfully determine the location of user and display risk assessment.
 * Performance
+The app will be bug free and not crash while using it.
 * Supportability
-* Implementation
-* Interface
-* Packaging
-* Legal
+This app will only support iOS apps and will not work for Android or Google phones.
+
 
 
 ## System Models
@@ -75,8 +90,5 @@ The scenarios integral to this software occur when a user enters a building, zon
 ### Object Model
 
 ![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Object_Domain_Model.png)
-
 ### Dynamic Model
-
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Sequence%20Diagram.png)
 ### User Interface-Navigational Paths and screen mockups
