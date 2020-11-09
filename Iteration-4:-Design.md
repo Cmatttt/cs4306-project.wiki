@@ -62,3 +62,8 @@ Normal users will only be able to view their risk map and nothing else.
 ### Global software control
 
 ### Boundary conditions
+
+***
+
+## Subsystem services
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Sequence%20Diagram.png)
