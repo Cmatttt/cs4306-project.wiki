@@ -1,0 +1,54 @@
+# Covid-19 Risk Map
+
+***
+##  Team Members
+
+***
+Ethan Williams, Christian Matthews , Ugonna Oparaochaekwe
+
+## Introduction
+
+***
+### Purpose of the system
+
+The purpose of this system is to provide users with an app on their phone to let them know of the potential risk of getting COVID-19 in the area they are in. While using this app the user will know based on their location of their risk and be instructed to take proper precaution.
+
+### Design goals
+
+### Definitions, acronyms, and abbreviations
+
+### References
+
+* [Data being grabbed from here](https://dshs.texas.gov/coronavirus/additionaldata.aspx)
+
+* <https://developer.apple.com/library/archive/documentation/ToolsLanguages/Conceptual/Xcode_Overview/NavigatingYourWorkspace.html>
+
+* <https://developers.google.com/maps/documentation/ios-sdk/start>
+
+* <https://guides.cocoapods.org/using/getting-started.html>
+
+* <https://developer.apple.com/documentation/corelocation/>
+
+* <https://developer.apple.com/documentation/corelocation/cllocationmanager>
+
+### Overview
+
+## Current system
+
+***
+
+Currently the System grabs the users location (with permission) and places that location on the map. from here we will be able to call the data file to create the algorithm to create the risk assessment then display the risk.
+
+## Proposed system
+
+***
+
+### Overview
+
+The goal of this system is to have a handheld tool for Texas residents to have to be able to know the risk of where they are at whether they are traveling or going to the store. Having a tool like this could help users know their risk and could help make a decision on where to stop to take a break while traveling.
+
+### Subsystem decomposition
+### Hardware/software mappin
+### Access control and security
+### Global software control
+### Boundary conditions
