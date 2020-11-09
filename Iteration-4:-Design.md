@@ -59,7 +59,7 @@ The goal of this system is to have a handheld tool for Texas residents to have t
 
 ### Access control and security
 
-Normal users will only be able to view their risk map and nothing else.
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Access%20Matrix.png)
 
 ### Global software control
 
