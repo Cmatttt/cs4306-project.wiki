@@ -15,7 +15,10 @@ The purpose of this system is to provide users with an app on their phone to let
 
 ### Design goals
 
+Our design goal is to design a UI that is easily accessible for any user with clear and easy to read text that is easy on the eyes.
+
 ### Definitions, acronyms, and abbreviations
+Covid-19: Corona virus, Corona, Flu
 
 ### References
 
@@ -48,7 +51,14 @@ Currently the System grabs the users location (with permission) and places that 
 The goal of this system is to have a handheld tool for Texas residents to have to be able to know the risk of where they are at whether they are traveling or going to the store. Having a tool like this could help users know their risk and could help make a decision on where to stop to take a break while traveling.
 
 ### Subsystem decomposition
-### Hardware/software mappin
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Object_Domain_Model.png)
+
+### Hardware/software mapping
+
 ### Access control and security
+
+Normal users will only be able to view their risk map and nothing else.
+
 ### Global software control
+
 ### Boundary conditions
