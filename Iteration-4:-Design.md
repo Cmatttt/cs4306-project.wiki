@@ -63,6 +63,8 @@ The goal of this system is to have a handheld tool for Texas residents to have t
 
 ### Global software control
 
+This software works by taking the users current location and using Google Places API it will find the type of place they are at then it will run the algorithm on their city to determine the risk of that certain area.
+
 ### Boundary conditions
 
 ***
