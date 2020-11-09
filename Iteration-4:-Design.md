@@ -55,6 +55,8 @@ The goal of this system is to have a handheld tool for Texas residents to have t
 
 ### Hardware/software mapping
 
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Deployment%20Diagram.png)
+
 ### Access control and security
 
 Normal users will only be able to view their risk map and nothing else.
