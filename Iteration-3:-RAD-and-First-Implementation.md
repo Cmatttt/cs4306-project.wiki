@@ -88,19 +88,19 @@ The scenarios integral to this software occur when a user enters a building, zon
 
 ### Use Case Model
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Use%20Case%20Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/UseCase.jpg)
 
 ### Object Model
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Object_Domain_Model.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Object_Domain_Model.png)
 
 ### Dynamic Model
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Sequence%20Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Sequence%20Diagram-1.png)
 
 ### User Interface-Navigational Paths and screen mockups
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Flow.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Screen%20Shot%202020-11-28%20at%201.23.01%20AM.png)
 
 # First Implementation
 
