@@ -5,6 +5,6 @@ This app will help people in Texas or people traveling through Texas know the ri
 The app was created by Ethan Williams, Christian Matthews and Ugonna Oparaochaekwe as a group project for CS4306 Software Engineering in the fall semester of 2020 at Angelo State University.
 
 * [RAD (Iteration 3)](https://github.com/Cmatttt/cs4306-project/wiki/Iteration-3:-RAD-and-First-Implementation)
-* [RDD (Iteration 4)](https://github.com/Cmatttt/cs4306-project/wiki/Iteration-4:-Design)
+* [SDD (Iteration 4)](https://github.com/Cmatttt/cs4306-project/wiki/Iteration-4:-Design)
 * [Installation](https://github.com/Cmatttt/cs4306-project/wiki/Installation)
 * [User Manual](https://github.com/Cmatttt/cs4306-project/wiki/User_Manual)
