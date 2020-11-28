@@ -51,15 +51,15 @@ Currently the System grabs the users location (with permission) and places that 
 The goal of this system is to have a handheld tool for Texas residents to have to be able to know the risk of where they are at whether they are traveling or going to the store. Having a tool like this could help users know their risk and could help make a decision on where to stop to take a break while traveling.
 
 ### Subsystem decomposition
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Object_Domain_Model.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Object_Domain_Model.png)
 
 ### Hardware/software mapping
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Deployment%20Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/hwswMapping.jpg)
 
 ### Access control and security
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Access%20Matrix%202.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Access%20Matrix%202.png)
 
 ### Global software control
 
@@ -70,6 +70,6 @@ This software works by taking the users current location and using Google Places
 ***
 
 ## Subsystem services
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Sequence%20Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Sequence%20Diagram-1.png)
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Software%20Development.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/Software%20Development.png)
