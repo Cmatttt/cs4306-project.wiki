@@ -27,7 +27,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ## UML Use Case Diagram
 
 ***
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Use%20Case%20Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/UseCase.jpg)
 
 ## Key use-cases
 
@@ -41,7 +41,7 @@ We seek to provide an accessible tool for the public to assess their Covid-19 ri
 ## UML Class diagram
 
 ***
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/UML%20Class%20Diagram.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/UML%20Class%20Diagram.png)
 
 
 ## Architecture
@@ -61,6 +61,6 @@ Components used
 ***
 Here we have just our initial code that calls the google api using my generated api key to give us our map on a fixed location (MCS building) from here doing this helped me get familiar with Swift programming language and now we have a map to go off of.
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/CodePic.png)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/CodePic.png)
 
-![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/AppView_35.jpg)
+![alt text](https://github.com/Cmatttt/cs4306-project/blob/master/Pictures/AppView_35.jpg)
